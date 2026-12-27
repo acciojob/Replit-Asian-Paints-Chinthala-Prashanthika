@@ -17,9 +17,15 @@ document.getElementById("change_button").addEventListener("click", function () {
 
 // Reset button functionality
 document.getElementById("Reset").addEventListener("click", function () {
-    // Get all grid items
     let gridItems = document.querySelectorAll(".grid-item");
 
+    gridItems.forEach(function (item) {
+        item.style.backgroundColor = "transparent";
+    });
+
+    document.getElementById("block_id").value = "";
+    document.getElementById("colour_id").value = "";
+});
     // Reset the background color of every grid item
     gridItems.forEach(function (item) {
         item.style.backgroundColor = "";
